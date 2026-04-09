@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Please fill in the required details:</h1>
+    <input type="text" placeholder="Enter your name"/>
+    <input type="number" placeholder="Enter your mobile number"/>
+    <input type="text" placeholder="Enter your Address"/>
+</body>
+<style>
+    input{
+        width: 300px;
+        height: 50px;
+    }
+    body{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height:70vh;
+        gap: 20px;
+        background: linear-gradient(-45deg, yellow,lightgreen,lightblue,pink);
+        animation: spin 5s ease infinite;
+        background-size: 200% 200%;
+        }@keyframes spin{
+            0%{
+                background-position: 0% 50%;
+            }
+            50%{
+                background-position: 50% 100%;
+            }
+            100%{
+                background-position: 0% 50%;
+            }
+        }
+</style>
+</html>
